@@ -18,7 +18,7 @@
 - 💻 Strong in **Core Java & Problem Solving**  
 - 🧠 Built a **Deep Learning CNN project for Alzheimer’s prediction**  
 - 🌱 Currently improving **DSA & Backend Development**  
-- 🎯 Targeting **Software Engineer / GenC roles**
+- 🎯 Targeting **Software Engineer /Developer roles**
 
 ---
 
